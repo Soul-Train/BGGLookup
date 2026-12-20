@@ -1,9 +1,9 @@
 {
-  "built": "2026-12-20 14:54 UTC",
+  "built": "2026-12-20 15:04 UTC",
   "count": 20000,
   "bytes": 3247549,
   "index_keys": 36332,
   "index_bytes": 1205145,
-  "swept_to": 489379,
+  "swept_to": 492819,
   "carried_forward": 20000
 }
